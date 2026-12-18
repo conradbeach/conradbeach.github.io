@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!--
+  Source for resume.pdf. To rebuild the PDF after editing, run from the
+  repository root:
+
+    google-chrome-stable --headless --no-pdf-header-footer \
+      --virtual-time-budget=10000 --print-to-pdf=files/resume.pdf \
+      "file://$PWD/files/resume.html"
+
+  Check that it still fits on one page: pdfinfo files/resume.pdf | grep Pages
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Resume - Conrad Beach</title>
+  <style>
+    /* Static fonts: variable fonts end up as Type 3 fonts in Chrome's PDFs,
+       which resume parsers read poorly. */
+    @font-face {
+      font-family: "Merriweather";
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/merriweather@latest/latin-400-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Merriweather";
+      font-weight: 700;
+      font-style: normal;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/merriweather@latest/latin-700-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Merriweather";
+      font-weight: 400;
+      font-style: italic;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/merriweather@latest/latin-400-italic.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Open Sans";
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/open-sans@latest/latin-400-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Open Sans";
+      font-weight: 700;
+      font-style: normal;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/open-sans@latest/latin-700-normal.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Open Sans";
+      font-weight: 400;
+      font-style: italic;
+      font-display: block;
+      src: url("https://cdn.jsdelivr.net/fontsource/fonts/open-sans@latest/latin-400-italic.woff2") format("woff2");
+    }
+
+    @page { size: letter; margin: 0; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 612pt;
+      padding: 42pt 45pt 0 43pt;
+      font-family: "Open Sans", sans-serif;
+      color: #000;
+    }
+
+    a { color: #1155cc; }
+
+    .row { display: flex; }
+    .main { width: 358.5pt; padding: 0 7.5pt; }
+    .side { width: 165pt; padding: 0 7.5pt; }
+
+    header.row { height: 91.5pt; }
+    h1 {
+      font-family: "Merriweather", serif;
+      font-size: 36pt;
+      line-height: 1;
+      margin: 8pt 0 13pt;
+    }
+    .tagline { font-size: 12pt; }
+    .contact { font-size: 9pt; line-height: 12.75pt; padding-top: 6.5pt; }
+
+    h2 {
+      font-size: 14pt;
+      line-height: 1.2;
+      color: #2079c7;
+      text-transform: uppercase;
+      margin: 38pt 0 15.5pt;
+    }
+    section + section h2 { margin-top: 34.5pt; }
+
+    .entry { margin-bottom: 16pt; }
+    .entry h3 {
+      font-family: "Merriweather", serif;
+      font-size: 11pt;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+    .entry h3 strong { font-weight: 700; }
+    .entry h3 em { font-style: italic; }
+    .dates { font-size: 9pt; color: #666; margin: 0.5pt 0 4pt; }
+    .entry p:last-child {
+      font-family: "Merriweather", serif;
+      font-size: 9pt;
+      line-height: 15pt;
+      color: #666;
+    }
+
+    .side ul {
+      list-style: none;
+      font-family: "Merriweather", serif;
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 14.4pt;
+      color: #434343;
+    }
+  </style>
+</head>
+<body>
+  <header class="row">
+    <div class="main">
+      <h1>Conrad Beach</h1>
+      <p class="tagline">Web Developer - <em>About 10 Years of Experience</em></p>
+    </div>
+    <div class="side contact">
+      <p>Logan, Utah, United States</p>
+      <p>(435) 232-9842</p>
+      <p><a href="mailto:conradbeach@hey.com">conradbeach@hey.com</a></p>
+      <p><a href="https://conradbeach.github.io/">conradbeach.github.io</a></p>
+      <p><a href="https://github.com/conradbeach">github.com/conradbeach</a></p>
+      <p><a href="https://www.linkedin.com/in/conrad-beach">linkedin.com/in/conrad-beach</a></p>
+    </div>
+  </header>
+
+  <div class="row">
+    <div class="main">
+      <section>
+        <h2>Experience</h2>
+
+        <div class="entry">
+          <h3><strong>Deseret Book Company,</strong> Remote — <em>Back-end Rails Developer</em></h3>
+          <p class="dates">June 2024 - Present</p>
+          <p>Build back-end web services with Ruby on Rails to support our various
+          <span style="white-space: nowrap">e-commerce</span> and media applications.</p>
+        </div>
+
+        <div class="entry">
+          <h3><strong>SimplePractice,</strong> Remote — <em>Full-stack Web Developer</em></h3>
+          <p class="dates">December 2021 - May 2024</p>
+          <p>Built applications to support mental health professionals. Did
+          full-stack development using Rails and Hotwire.</p>
+        </div>
+
+        <div class="entry">
+          <h3><strong>Atomic Jolt,</strong> Logan, UT &amp; Remote — <em>Full-stack Web Developer</em></h3>
+          <p class="dates">December 2016 - December 2017, October 2019 - October 2021</p>
+          <p>Helped build education software for clients along with a few in-house
+          products. Worked on the full stack using React and Rails. Worked as an
+          individual contributor and a technical lead on a number of projects.</p>
+        </div>
+
+        <div class="entry">
+          <h3><strong>Journal Technologies,</strong> Logan, UT — <em>Back-end Web Developer</em></h3>
+          <p class="dates">February 2018 - April 2019</p>
+          <p>Primarily did back-end development with Rails. Created and documented
+          APIs which were consumed by both front-end applications and external
+          applications.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+
+        <div class="entry">
+          <h3><strong>Launch School,</strong> Remote — <em>Web Development</em></h3>
+          <p class="dates">February 2016 - July 2017</p>
+          <p>Studied various languages and tools used in modern web development.
+          Emphasized JavaScript, Ruby and Rails. The teaching philosophy focused on
+          mastering fundamentals of development that do not change such as truly
+          understanding problems and finding correct, quality solutions. Was
+          considered one of the top students during my time there.</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="side">
+      <section>
+        <h2>Values</h2>
+        <ul>
+          <li>Being Good</li>
+          <li>Doing Good</li>
+          <li>Constant Improvement</li>
+          <li>Craftsmanship</li>
+          <li>Joy</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Primary Technical Skills</h2>
+        <ul>
+          <li>Ruby</li>
+          <li>Ruby on Rails</li>
+          <li>RESTful APIs</li>
+          <li>Agentic Development</li>
+          <li>Version Control with Git</li>
+          <li>Thoughtful Design</li>
+          <li>Clean, Reliable Code</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
